@@ -1,0 +1,158 @@
+[
+  {
+    "id": 0,
+    "name": "Housing loans at rural co-operative banks",
+    "note": "Under the amendment, a rural co-operative bank with deposits of ₹1,000 crore or less at the preceding 31 March must include the moratorium within the 20-year housing loan limit. A two-year moratorium leaves at most 18 years for repayment.",
+    "ask": "A covered bank grants the full two-year moratorium. How long can repayment last after that?",
+    "answers": [
+      "18 years",
+      "20 years",
+      "22 years",
+      "25 years"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+  },
+  {
+    "id": 1,
+    "name": "Two deadlines for merchant bankers",
+    "note": "The separate business unit deadline moved to 30 June 2027. The revised half-yearly report depends on integration with the SI portal. Until then, merchant bankers still file in the existing format.",
+    "ask": "What must a merchant banker do while the revised reporting format awaits portal integration?",
+    "answers": [
+      "File using the existing format",
+      "Stop filing",
+      "File annually",
+      "Submit both formats"
+    ],
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf"
+  },
+  {
+    "id": 2,
+    "name": "Old rules and new exposures",
+    "note": "The replacement rules on concentration risk for rural co-operative banks take effect on 1 April 2027. Actions already initiated under the earlier directions remain governed by those earlier provisions.",
+    "ask": "Which rules govern an action already initiated under the repealed directions?",
+    "answers": [
+      "The earlier directions",
+      "Only the replacement rules",
+      "Neither set",
+      "The bank chooses"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0"
+  },
+  {
+    "id": 3,
+    "name": "Testing disaster recovery",
+    "note": "For the non-working-day drill under paragraph 3, the minimum four hours of market operations include the switch to the recovery site. Check the circular for exceptions, including depositories.",
+    "ask": "A covered exchange spends 30 minutes switching sites during its drill. What is the minimum total drill duration under paragraph 3.3?",
+    "answers": [
+      "4 hours",
+      "4½ hours",
+      "3½ hours",
+      "6 hours"
+    ],
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html"
+  },
+  {
+    "id": 4,
+    "name": "Responsible AI in finance",
+    "note": "RBI’s RAAI guidance connects AI use with risk appetite, oversight and human involvement. A useful interview example is a lender deciding which automated decisions need human review.",
+    "ask": "Which issue belongs to AI governance under RBI’s RAAI guidance?",
+    "answers": [
+      "Risk tiering and human involvement",
+      "Setting the repo rate",
+      "Index rebalancing",
+      "Stamp duty collection"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
+  },
+  {
+    "id": 5,
+    "name": "FEMA and debt instruments",
+    "note": "The Fifth Amendment changes Schedule 1 of the 2019 debt instrument regulations. Publication in the Official Gazette triggers commencement. The date printed on a notification can differ from its publication date.",
+    "ask": "What triggers commencement of the Fifth Amendment to the FEMA debt instrument regulations?",
+    "answers": [
+      "Official Gazette publication",
+      "Next financial year",
+      "RBI website upload",
+      "Parliamentary budget day"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
+  },
+  {
+    "id": 6,
+    "name": "Concentration risk",
+    "note": "Many separate loans can still expose a bank to one shock. A single borrower, connected borrowers or a common sector can create concentration risk.",
+    "ask": "A bank lends to 100 independent firms, all in one industry. Which risk remains pronounced?",
+    "answers": [
+      "Sector concentration",
+      "Settlement timing only",
+      "Currency conversion only",
+      "None because there are 100 firms"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0"
+  },
+  {
+    "id": 7,
+    "name": "Separate business units",
+    "note": "SEBI gave merchant bankers six additional months to implement the separate business unit framework. The extension ends on 30 June 2027.",
+    "ask": "What is the extended SBU compliance date for merchant bankers?",
+    "answers": [
+      "30 June 2027",
+      "31 March 2027",
+      "31 December 2026",
+      "1 April 2027"
+    ],
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf"
+  },
+  {
+    "id": 8,
+    "name": "The deposit threshold",
+    "note": "The smaller-bank rule uses deposits as of 31 March of the preceding financial year. The ₹1,000 crore threshold is inclusive. The housing loan moratorium ends by construction completion and cannot exceed 24 months from first disbursement.",
+    "ask": "A bank has exactly ₹1,000 crore in deposits on the reference date. Construction takes 30 months. What is the maximum moratorium?",
+    "answers": [
+      "24 months",
+      "30 months",
+      "36 months",
+      "12 months"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+  },
+  {
+    "id": 9,
+    "name": "Simulating an outage",
+    "note": "Paragraph 3 asks covered market infrastructure institutions to test switching to their disaster recovery site after simulating a disruption. The exercise described there takes place on a non-working day.",
+    "ask": "When does the simulated switch under paragraph 3 take place?",
+    "answers": [
+      "A non-working day",
+      "Every trading Monday",
+      "Only during a real outage",
+      "On budget day"
+    ],
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html"
+  },
+  {
+    "id": 10,
+    "name": "Effective date versus issue date",
+    "note": "RBI issued the replacement concentration risk directions on 10 December 2026. The new framework for rural co-operative banks starts on 1 April 2027.",
+    "ask": "When do the replacement concentration rules take effect?",
+    "answers": [
+      "1 April 2027",
+      "10 December 2026",
+      "31 March 2027",
+      "1 January 2027"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0"
+  },
+  {
+    "id": 11,
+    "name": "RBI’s AI principles",
+    "note": "RBI calls the foundational principles in its responsible AI guidance the Seven Sutras. The guidance also covers institutional strategy, policy and governance.",
+    "ask": "How many foundational sutras does RBI identify in its RAAI guidance?",
+    "answers": [
+      "Seven",
+      "Five",
+      "Six",
+      "Ten"
+    ],
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
+  }
+]

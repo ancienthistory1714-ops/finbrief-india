@@ -1,0 +1,92 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel=manifest href="/manifest.webmanifest"><link rel=icon href=/icon.svg><meta name=theme-color content="#102e2b"><title>Finbrief India</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#102e2b;font:15px system-ui}main,header{max-width:840px;margin:auto;padding:0 18px}header,nav,.line,article{display:flex;align-items:center;gap:9px}header{height:76px}b{font-size:24px;letter-spacing:-1px}button,input{font:inherit;color:inherit;border:0;background:transparent}button{cursor:pointer;border-radius:24px;padding:10px 14px;font-weight:600;font-size:14px}button:hover{background:#dbe9df}.push{margin-left:auto}svg{vertical-align:middle}section{position:relative;overflow:hidden;background:#103831;color:#fff;border-radius:22px;padding:26px 22px}section svg{position:absolute;bottom:0;right:0;width:44%;opacity:.7}small{font: bold 11px monospace;letter-spacing:1px;text-transform:uppercase}section small{color:#dcfa80}h1{font:normal clamp(32px,6vw,46px) Georgia;margin:18px 0 8px;letter-spacing:-1.5px;position:relative}section button{padding:5px 0;color:#dbebdf;font:12px system-ui;position:relative}section button:hover{background:#23554a}nav{margin:20px 0 14px;gap:4px}nav button{flex:1;padding:10px 3px}button.on{background:#103831;color:white}.search{background:white;border:1px solid #dde1d9;padding:11px 15px;border-radius:14px}input{width:100%;min-width:0;font-size:16px;outline-color:#688679}#count{margin:22px 3px 12px;color:#506960;font-size:13px}article{background:white;border-radius:16px;margin:10px 0;padding:18px;align-items:flex-start;border:1px solid #e4e7df}article button{padding:7px;margin:-5px -7px 0 auto}a{color:inherit;text-decoration:none}article a{display:block;flex:1;min-width:0}a:hover{text-decoration:underline}h2{font-size:17px;line-height:1.4;font-weight:600;letter-spacing:-.3px;margin:12px 0 2px;overflow-wrap:anywhere}time{color:#63746f;font-size:12px}em{font:600 11px system-ui;background:#deefe5;color:#195e48;border-radius:6px;padding:5px 8px}.SEBI{background:#e9e7ff;color:#5045a1}.News{background:#fff1cd;color:#8b5007}dialog{width:min(94%,520px);border:none;border-radius:20px;color:inherit;padding:22px}dialog::backdrop{background:#082a2699}dialog p{line-height:1.6;font-size:14px}dialog a{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #ddd;font-size:13px}#more{display:block;margin:24px auto;background:#dbfa80}#more[hidden]{display:none}#list{padding-bottom:4px}@media(max-width:500px){article{padding:15px}header,main{padding:0 13px}section svg{width:35%}nav button{font-size:13px}h2{font-size:16px}}
+#studyLabel{display:block;color:#dbfa80;margin-top:20px;font-size:12px}#daily,#review,#notes{padding:10px 13px;margin:8px 5px 0 0;border-radius:24px;font-weight:600;font-size:13px;background:#244e46;color:white}#daily,#panel .go{background:#dbfa80;color:#103831}#panel .go{margin-top:12px}#panel .option{display:block;text-align:left;width:100%;padding:14px;margin-top:9px;border:1px solid #d9e2db;border-radius:12px}#panel h2{font:26px/1.2 Georgia;margin:18px 0}#panel .correct{background:#d7f4db;color:#164c2e}#panel .wrong{background:#ffe2dc;color:#892c17}#panel small{color:#427363}#panel p{font-size:16px}#high{white-space:nowrap;font-size:12px;padding:7px 10px;border:1px solid #d9e2db}.rating{font-size:11px;color:#526960;margin-top:9px;display:block}.rating strong{color:#186354}.rating button{font-size:12px;padding:5px 8px;background:#eef5dc;margin-left:6px}section svg{pointer-events:none}dialog{max-height:88dvh}article>div{flex:1;min-width:0}#list article>a{flex:1}@media(max-width:450px){#daily,#review,#notes{padding:9px;font-size:12px}section{padding:20px 14px}.line{flex-wrap:wrap}.search{flex-wrap:nowrap}}
+</style>
+<header><img src=/icon.svg width=34 alt=""><b>Finbrief</b><small class=push>INDIA</small><button id=refresh aria-label="Refresh feeds" style="font-size:22px">↻</button></header>
+<main><section><svg viewBox="0 0 300 156"><defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#fff" opacity=".16" fill="none"/></pattern></defs><path fill="url(#g)" d="M0 0h300v156H0z"/><path d="M0 155L58 130 92 134 144 82 182 105 258 37 300 23" fill="none" stroke="#dafa76" stroke-width="3"/><circle cx="258" cy="37" r="6" fill="#dbfa80"/></svg><small id=today></small><h1>Financial briefing</h1><button id=statusBtn>Checking sources…</button><span id=studyLabel></span><button id=daily></button><button id=review></button><button id=notes>AI notes</button></section><dialog id=study><button style="float:right" onclick="this.closest('dialog').close()">Close</button><div id=panel></div></dialog>
+<nav id=tabs></nav><div class="line search"><svg width=22 height=21 viewBox="0 0 24 24" stroke="currentColor" fill=none stroke-width=2><circle cx=10 cy=10 r=7 /><path d="M15 15l6 6"/></svg><input type=search id=q placeholder="Search topics or circulars" aria-label="Search feed"><button id=high>High only</button></div>
+<div id=count></div><button id="exportFeed">Export results ↓ JSON</button><div id=list></div><button id=more>Show more ↓</button></main>
+<dialog id=details><button style="float:right" onclick="details.close()">Close</button><h2>Source status</h2><p>Latest available listings only. Checks run on opening and every 30 minutes while visible. Saved items and history stay on this device. News uses keyword filters. Dates show publication, not compliance deadlines.</p><div id=sources></div><p>Start with the 14 Dec 2026 snapshot if live sources are unavailable. Tap any source to check its archive. For quick access, use Add to Home Screen in your phone browser.</p></dialog>
+<script>
+const boot=/*BOOT*/, $=id=>document.getElementById(id),fmt=(v,o)=>new Date(v).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',...o})
+let tab='All',limit=20,busy=false,db=new Map(),saved=new Set(JSON.parse(localStorage.saved||'[]')),checks=JSON.parse(localStorage.checks||'[]')
+const key=x=>x.url.toLowerCase().replace('&mode=0',''),add=x=>db.set(key(x),x)
+boot.snapshot.flat().forEach(add);JSON.parse(localStorage.historyItems||'[]').forEach(add)
+function render(){
+$('today').textContent=fmt(Date.now(),{weekday:'long',day:'numeric',month:'short',year:'numeric'})
+$('tabs').replaceChildren()
+for(let label of ['All','RBI','SEBI','News','Saved']){
+let b=document.createElement('button');b.textContent=label;b.className=tab===label?'on':'';b.onclick=()=>{tab=label;limit=20;render()};$('tabs').append(b)}
+let rows=[...db.values()].filter(x=>!$("high").classList.contains("on")||priority(x)==="High").filter(x=>(tab==='All'||x.source===tab||tab==='Saved'&&saved.has(key(x)))&&$('q').value.toLowerCase().trim().split(/\s+/).every(w=>(x.title+' '+x.kind+' '+x.source).toLowerCase().includes(w))).sort((a,b)=>b.date-a.date)
+$('count').textContent=rows.length?rows.length+' items  ·  Newest first':tab==='Saved'?'No matching bookmarks. Tap a bookmark to save a story.':'No matches. Try another topic or tab.'
+$('exportFeed').hidden=!rows.length
+$('exportFeed').onclick=()=>{
+  const link=document.createElement('a')
+  link.download='finbrief.json'
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json'}))
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+$('list').replaceChildren()
+for(let x of rows.slice(0,limit)){
+let el=document.createElement('article'),yes=saved.has(key(x))
+el.innerHTML='<a target="_blank" rel="noopener noreferrer"><div class=line><em></em><time></time></div><h2></h2></a><button><svg width="21" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="'+(yes?'#103831':'none')+'" stroke-width="1.6"><path d="M5 3h14v18l-7-5-7 5z"/></svg></button>'
+let a=el.firstChild;a.href=x.url;let badge=a.querySelector('em');badge.className=x.source;badge.textContent=(x.source==='News'?'':x.source+' · ')+x.kind
+a.querySelector('time').textContent=fmt(x.date,{day:x.month?undefined:'numeric',month:'short',year:'numeric'})
+a.lastChild.textContent=x.title;let btn=el.lastChild;btn.ariaLabel=yes?'Remove bookmark':'Save bookmark';btn.onclick=()=>{yes?saved.delete(key(x)):saved.add(key(x));localStorage.saved=JSON.stringify([...saved]);render()};let box=document.createElement('div');el.prepend(box);box.append(a);let tag=element('span','',box);tag.className='rating';element(priority(x)==='High'?'strong':'span',priority(x)+' priority',tag);let b=bank.find(y=>key(y.x)===key(x));if(b)element('button','AI note ↗',tag,()=>explain(b));$('list').append(el)}
+$('more').hidden=rows.length<=limit}
+async function update(){
+if(busy)return;busy=true;$('statusBtn').textContent='Checking sources…';let n=0
+try{let data=await (await fetch('/feed')).json();data.forEach(({items,time},i)=>{items.forEach(add);if(time){checks[i]=time;if(Date.now()-time<1200000)n++}})
+localStorage.checks=JSON.stringify(checks);localStorage.historyItems=JSON.stringify([...db.values()].sort((a,b)=>b.date-a.date).filter((x,i)=>i<1800||saved.has(key(x))))}catch{}
+$('statusBtn').textContent=(n?n+' of '+boot.names.length+' feeds checked':'Offline · 14 Dec 2026 archive')+'  ·  Sources ↗';busy=false;render()}
+$('statusBtn').onclick=()=>{$('sources').replaceChildren();boot.names.forEach((name,i)=>{let a=document.createElement('a');a.href=boot.urls[i];a.target='_blank';a.textContent=name+' ↗';let s=document.createElement('span');s.textContent=checks[i]?new Date(checks[i]).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' IST':'No live data';a.append(s);$('sources').append(a)});$('details').showModal()}
+const bank=boot.questions.map(b=>({...b,x:boot.snapshot.find(x=>x.url===b.url)}))
+const day=()=>Math.floor((Date.now()+19800000)/86400000)
+let state=JSON.parse(localStorage.finStudy||'{"queue":{},"results":{}}'),mode='daily',round=[],pos=0,right=0,locked=false
+const due=()=>bank.filter(b=>state.queue[b.id]?.next<=day())
+function priority(x){
+if(bank.some(b=>key(b.x)===key(x))||/monetary policy|repo rate|inflation|gdp|financial stability|capital adequacy|mutual funds|fema|foreign exchange|kyc|prudential|liquidity|derivatives|risk management|budget|fiscal deficit|pension/i.test(x.title))return 'High'
+return /district|holiday|cancellation|renewal of recognition/i.test(x.title)?'Low':'Medium'}
+function daily(){return Array.from({length:5},(_,i)=>bank[(day()*5+i)%bank.length])}
+function summary(){
+let score=state.results[day()]
+$('daily').textContent=score===undefined?'Start daily quiz →':'Retry quiz · '+score+'/5'
+$('review').textContent='Review · '+due().length
+$('studyLabel').textContent='5 questions · '+(score===undefined?'New today':'Best score saved')
+}
+function element(tag,label,parent,handler){
+let e=document.createElement(tag);e.textContent=label;parent.append(e);if(handler)e.onclick=handler;return e}
+function source(b){let a=element('a',b.x.source+' · Open original notice ↗',$('panel'));a.href=b.x.url;a.target='_blank';a.rel='noopener'}
+function panel(title){let p=$('panel');p.replaceChildren();element('small',title,p);if(!$('study').open)$('study').showModal();$('study').scrollTop=0;return p}
+function explain(b){
+let p=panel('AI study note · '+b.x.source);element('h2',b.name,p);element('p',b.note,p);source(b);element('button','Practice this topic',p,()=>start('practice',[b])).className='go'}
+function start(m,items){mode=m;round=items;pos=right=0;question()}
+function question(){
+if(!round.length){let p=panel('Revision');element('h2','Nothing due today',p);element('p','Missed questions return tomorrow. Correct answers return after 3, 7 and then 14 days. Progress stays on this device.',p)
+for(let b of bank.filter(b=>state.queue[b.id]).sort((a,b)=>state.queue[a.id].next-state.queue[b.id].next))element('button',fmt(state.queue[b.id].next*86400000,{day:'numeric',month:'short'})+' · '+b.name,p,()=>explain(b));return}
+if(pos===round.length){let p=panel('Session complete');element('h2',right+' of '+pos+' correct',p);element('p',right===pos?'All correct. Your next reviews are scheduled.':'Missed questions return tomorrow. Open Review to see your schedule.',p);element('button','Back to briefing',p,()=>$('study').close()).className='go';return}
+let b=round[pos],p=panel(b.x.source+' · Question '+(pos+1)+' of '+round.length);locked=false
+element('h2',b.ask,p);let buttons=[]
+for(let i=0;i<4;i++){
+let idx=(i+day()+b.id*3+Math.floor(b.id/3))%4
+let el=element('button',String.fromCharCode(65+i)+'   '+b.answers[idx],p,()=>{
+if(locked)return;locked=true
+let ok=idx===0;if(ok)right++
+buttons.forEach(([e,k])=>{e.disabled=true;if(!k)e.classList.add('correct');else if(e===el)e.classList.add('wrong')})
+let old=state.queue[b.id],step=ok?Math.min(3,(old?.step||0)+1):0
+if(!ok||old?.last!==day())state.queue[b.id]={step,last:day(),next:day()+[1,3,7,14][step]}
+if(mode==='daily'&&pos===4)state.results[day()]=Math.max(right,state.results[day()]||0)
+localStorage.finStudy=JSON.stringify(state);summary()
+element('p',(ok?'Correct. ':'Review this. ')+b.note,p);source(b)
+element('button',pos+1===round.length?'See score':'Next question →',p,()=>{pos++;question()}).className='go'
+p.lastChild.scrollIntoView({block:'nearest'})
+});el.className='option';buttons.push([el,idx])}}
+$('daily').onclick=()=>start('daily',daily());$('review').onclick=()=>start('review',due())
+$('notes').onclick=()=>{let p=panel('Study notes · Dec 2026 · Verify against original notices');element('h2','Exam essentials',p);element('p','Selected explanations from original notices. High, medium and low are topic-based study priorities for RBI, SEBI and PFRDA, not predictions of exam questions.',p);for(let b of bank)element('button',b.x.source+' · '+b.name+' ↗',p,()=>explain(b)).className='option'}
+$('high').onclick=()=>{$('high').classList.toggle('on');limit=20;render()};summary()
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){summary();update()}})
+
+$('refresh').onclick=update;$('q').oninput=()=>{limit=20;render()};$('more').onclick=()=>{limit+=20;render()};render();update();setInterval(()=>{if(!document.hidden)update()},1800000)
+</script></html>
